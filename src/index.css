@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.light {
+  background-color: #d8b4fe;
+  color: #000000;
+}
+
+.dark {
+  background-color: #240024;
+  color: #000000;
+}
+
+/* Optional boxes */
+.border {
+  border: 1px solid gray;
+}
